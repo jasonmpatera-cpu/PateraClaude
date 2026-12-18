@@ -1,0 +1,8 @@
+{"level": 2, "ownLook": true, "use": "personal", "core": "current temperature and condition where I am, plus a 4 to 5 day forecast with highs and lows, also on the small size", "asked": "crisp, sharp, professional appearing; new color scheme; 4-5 day forecast on the small widget", "theme": false, "build": "weather",
+"things": ["forecast table", "column grid", "weather icon", "hairline rule", "range bar", "data terminal"],
+"ideas": [
+ {"name": "Forecast table", "body": "white card, near-black type, hairline rules between day columns, deep blue accent for icons and bars", "holds": "hero is now; each column is a day with icon, high over low", "detail": "no scenery, no gradients", "own": false, "ground": "#FFFFFF #0A0F1A #5A6472 #0B5CAD, dark #0B0F14", "type": "default", "rows": "day, icon, low, range bar, high", "fit": 5, "calm": false},
+ {"name": "Navy terminal", "body": "deep navy card, white type, amber accent", "holds": "day columns", "detail": "no bars in small", "own": false, "ground": "#0E1A2B #FFFFFF #F2A93B", "type": "default", "rows": "day and temps", "fit": 4, "calm": false},
+ {"name": "Range ladder", "body": "rows of day range bars on one scale", "holds": "bar span is each day's low to high", "detail": "no hourly", "own": false, "ground": "#F4F6F8 #111827 #1D4ED8, dark #0F1115", "type": "default", "rows": "day, bar", "fit": 4, "calm": false},
+ {"name": "Plain card", "body": "white card, ink and gray text, one blue", "holds": "hero and day list", "detail": "no motif", "own": false, "ground": "#FFFFFF #111111 #6B7280 #2563EB, dark #121212", "type": "default", "rows": "day, high, low", "fit": 4, "calm": true}
+]}
